@@ -1,0 +1,21 @@
+{
+  "name": "landing-page-pei",
+  "version": "1.0.0",
+  "description": "PEI Inteligente - Plataforma para criação de Planos Educacionais Individualizados",
+  "type": "module",
+  "scripts": {
+    "build": "echo 'Static site - no build needed'",
+    "dev": "echo 'Use a local server to preview'",
+    "lint": "echo 'No linter configured'"
+  },
+  "keywords": [
+    "education",
+    "pei",
+    "accessibility"
+  ],
+  "author": "Ricardo Santos",
+  "license": "ISC",
+  "dependencies": {
+    "@vercel/analytics": "^1.1.1"
+  }
+}

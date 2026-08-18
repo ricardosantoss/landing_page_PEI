@@ -1,6 +1,9 @@
 {
   "cleanUrls": true,
   "trailingSlash": false,
+  "analytics": {
+    "enable": true
+  },
   "headers": [
     {
       "source": "/assets/(.*)",
